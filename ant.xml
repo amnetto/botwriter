@@ -1,0 +1,18 @@
+<project default="html_copy">
+    <target name="html_copy">
+        <echo message="Copying extension htmls."/>
+        <copy verbose="true"
+              todir="target/botwriter-2.0">
+            <fileset
+                dir="src/main/resources"
+                includes="*.html" />
+        </copy>
+        <copy verbose="true"
+              todir="target/botwriter-2.0">
+            <fileset
+                dir="src/main/resources"
+                includes="*.json" />
+        </copy>
+        <delete dir="target/botwriter-2.0/WEB-INF"/>
+    </target>
+</project>
